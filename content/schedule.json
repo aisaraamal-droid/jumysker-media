@@ -482,20 +482,5 @@
   "caption": "reels/r31-caption.txt",
   "story": "stories/r31-story.mp4",
   "ready": true
- },
- {
-  "id": "d1-toy",
-  "date": "2026-12-01",
-  "kind": "reel",
-  "title": "Тост на той за 15 секунд",
-  "lang": "KZ",
-  "host": "",
-  "files": [
-   "reels/d1-toy-tost.mp4"
-  ],
-  "cover": "reels/d1-toy-tost-cover.jpg",
-  "caption": "reels/d1-toy-tost-caption.txt",
-  "story": "stories/d1-toy-tost-story.mp4",
-  "ready": false
  }
 ]
