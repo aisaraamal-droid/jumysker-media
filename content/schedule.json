@@ -484,48 +484,18 @@
   "ready": true
  },
  {
-  "id": "r32",
+  "id": "d1-toy",
   "date": "2026-12-01",
   "kind": "reel",
-  "title": "Без риска: возврат денег",
-  "lang": "RU",
-  "host": "Ерлан",
-  "files": [
-   "reels/r32-erlan.mp4"
-  ],
-  "cover": "reels/r32-erlan-cover.jpg",
-  "caption": "reels/r32-caption.txt",
-  "story": "stories/r32-story.mp4",
-  "ready": false
- },
- {
-  "id": "r33",
-  "date": "2026-12-02",
-  "kind": "reel",
-  "title": "Қосымша жүктемей-ақ",
+  "title": "Тост на той за 15 секунд",
   "lang": "KZ",
-  "host": "Дана",
+  "host": "",
   "files": [
-   "reels/r33-dana.mp4"
+   "reels/d1-toy-tost.mp4"
   ],
-  "cover": "reels/r33-dana-cover.jpg",
-  "caption": "reels/r33-caption.txt",
-  "story": "stories/r33-story.mp4",
-  "ready": false
- },
- {
-  "id": "r34",
-  "date": "2026-12-03",
-  "kind": "reel",
-  "title": "Счета и налоги ИП в одном чате",
-  "lang": "RU",
-  "host": "Ерлан",
-  "files": [
-   "reels/r34-erlan.mp4"
-  ],
-  "cover": "reels/r34-erlan-cover.jpg",
-  "caption": "reels/r34-caption.txt",
-  "story": "stories/r34-story.mp4",
+  "cover": "reels/d1-toy-tost-cover.jpg",
+  "caption": "reels/d1-toy-tost-caption.txt",
+  "story": "stories/d1-toy-tost-story.mp4",
   "ready": false
  }
 ]
