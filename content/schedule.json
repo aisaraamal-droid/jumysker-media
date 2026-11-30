@@ -482,5 +482,20 @@
   "caption": "reels/r31-caption.txt",
   "story": "stories/r31-story.mp4",
   "ready": true
+ },
+ {
+  "id": "d1-kymbat",
+  "date": "2026-12-01",
+  "kind": "reel",
+  "title": "Клиент написал «қымбат екен»",
+  "lang": "RU",
+  "host": "",
+  "files": [
+   "reels/d1-kymbat.mp4"
+  ],
+  "cover": "reels/d1-kymbat-cover.jpg",
+  "caption": "reels/d1-kymbat-caption.txt",
+  "story": "stories/d1-kymbat-story.mp4",
+  "ready": true
  }
 ]
