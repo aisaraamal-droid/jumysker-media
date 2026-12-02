@@ -497,5 +497,20 @@
   "caption": "reels/d1-kymbat-caption.txt",
   "story": "stories/d1-kymbat-story.mp4",
   "ready": true
+ },
+ {
+  "id": "d2-kaspi",
+  "date": "2026-12-02",
+  "kind": "reel",
+  "title": "«Каспиге кейін аударамын»",
+  "lang": "RU",
+  "host": "",
+  "files": [
+   "reels/d2-kaspi.mp4"
+  ],
+  "cover": "reels/d2-kaspi-cover.jpg",
+  "caption": "reels/d2-kaspi-caption.txt",
+  "story": "stories/d2-kaspi-story.mp4",
+  "ready": true
  }
 ]
